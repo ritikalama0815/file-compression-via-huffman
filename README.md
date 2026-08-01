@@ -1,8 +1,6 @@
 # Huffman Compressor
 
-A small ZIP-style compressor built around Huffman coding. It's a complete,
-working implementation, not a sketch — round-trip tested on text, binary,
-empty, and single-symbol files.
+A small ZIP-style compressor built around Huffman coding. 
 
 ## Build
 
@@ -10,7 +8,7 @@ empty, and single-symbol files.
 make
 ```
 
-This produces a `huff` binary. (Or manually: `g++ -std=c++17 -O2 -o huff src/main.cpp src/huffman.cpp`)
+This produces a `huff` binary. (Or manually: `g++ -std=c++17 -O2 -o huff main.cpp huffman.cpp`)
 
 ## Usage
 
